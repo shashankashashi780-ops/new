@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shashank S P | Portfolio</title>
+
+<!-- FAVICON -->
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;background:#000;color:white;}
+
+/* HERO */
+.hero{padding:80px;}
+.hero h1{font-size:90px;font-weight:300;}
+.subtitle{color:#aaa;margin-top:10px;}
+
+.hero-grid{
+  display:flex;
+  gap:60px;
+  margin-top:40px;
+  align-items:center;
+}
+
+.hero-img{width:420px;}
+
+.hero-text p{margin:10px 0;font-size:18px;}
+
+.hero-text a{
+  margin-top:20px;
+  display:inline-block;
+  color:white;
+  text-decoration:underline;
+}
+
+/* PHILOSOPHY */
+.philosophy{padding:80px;display:flex;gap:80px;}
+.philosophy h2{font-size:50px;width:40%;}
+.philosophy p{width:50%;color:#ccc;line-height:1.7;}
+
+/* WORK */
+.work{padding:80px;}
+.work h2{font-size:50px;}
+
+.work-grid{
+  display:flex;
+  gap:30px;
+  margin-top:40px;
+}
+
+.work-grid img{
+  width:32%;
+  height:320px;
+  object-fit:cover;
+  transition:0.4s;
+}
+
+.work-grid img:hover{
+  transform:scale(1.05);
+}
+
+.work-caption{margin-top:20px;color:#aaa;}
+
+/* QUOTE (FIXED IMAGE + DARK OVERLAY) */
+.quote{
+  height:400px;
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80") center/cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.quote h2{
+  font-size:50px;
+  font-weight:300;
+}
+
+/* SERVICES */
+.services{padding:80px;}
+.services h2{font-size:50px;}
+
+.service-grid{
+  display:flex;
+  gap:40px;
+  margin-top:40px;
+}
+
+.service-grid p{color:#aaa;}
+
+/* CONTACT */
+.contact-final{
+  padding:100px 20px;
+  text-align:center;
+}
+
+.contact-img{
+  width:140px;
+  border-radius:50%;
+  margin-bottom:20px;
+}
+
+.contact-final h2{
+  font-size:50px;
+  font-weight:300;
+}
+
+.contact-desc{
+  max-width:500px;
+  margin:auto;
+  color:#aaa;
+}
+
+.contact-details{margin-top:20px;}
+.contact-details p{color:#ccc;}
+
+/* ANIMATION */
+.fade{
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s;
+}
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero-grid,.philosophy,.work-grid,.service-grid{
+    flex-direction:column;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero fade">
+  <h1>SHASHANK S P</h1>
+  <p class="subtitle">Software Developer</p>
+
+  <div class="hero-grid">
+    <img src="profile.jpg" class="hero-img">
+
+    <div class="hero-text">
+      <p>Web Development / Programming</p>
+      <p>UI Design / Digital Projects</p>
+      <p>Problem Solving</p>
+
+      <a href="resume.png" target="_blank">View Resume</a>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="philosophy fade">
+  <h2>My Development Philosophy</h2>
+  <p>
+    I believe software is about solving real problems and creating meaningful user experiences.
+  </p>
+</section>
+
+<!-- WORK -->
+<section class="work fade">
+  <h2>My Work</h2>
+
+  <div class="work-grid">
+    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c">
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+  </div>
+
+  <p class="work-caption">Projects & Development Work</p>
+</section>
+
+<!-- QUOTE -->
+<section class="quote fade">
+  <h2>Every project is a story waiting to be built.</h2>
+</section>
+
+<!-- SERVICES -->
+<section class="services fade">
+  <h2>What I Do</h2>
+
+  <div class="service-grid">
+    <div>
+      <h3>Web Development</h3>
+      <p>I build modern responsive websites.</p>
+    </div>
+
+    <div>
+      <h3>UI Design</h3>
+      <p>Clean and user-friendly interfaces.</p>
+    </div>
+
+    <div>
+      <h3>Problem Solving</h3>
+      <p>Efficient real-world solutions.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-final fade">
+
+  <img src="profile.jpg" class="contact-img">
+
+  <h2>Get in Touch</h2>
+
+  <p class="contact-desc">
+    I’m open to internships, freelance work, and collaborations.
+  </p>
+
+  <div class="contact-details">
+    <p>Email: shashankashashi780@gmail.com</p>
+    <p>Location: Tumkur, Karnataka</p>
+  </div>
+
+</section>
+
+<script>
+// SCROLL ANIMATION
+const elements = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll', () => {
+  elements.forEach(el => {
+    if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
